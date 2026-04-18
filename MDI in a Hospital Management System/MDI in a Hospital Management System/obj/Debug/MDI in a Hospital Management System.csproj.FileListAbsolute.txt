@@ -1,0 +1,9 @@
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\obj\Debug\MDI in a Hospital Management System.csproj.AssemblyReference.cache
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\obj\Debug\MDI_in_a_Hospital_Management_System.Properties.Resources.resources
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\obj\Debug\MDI in a Hospital Management System.csproj.GenerateResource.cache
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\obj\Debug\MDI in a Hospital Management System.csproj.CoreCompileInputs.cache
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\bin\Debug\MDI in a Hospital Management System.exe.config
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\bin\Debug\MDI in a Hospital Management System.exe
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\bin\Debug\MDI in a Hospital Management System.pdb
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\obj\Debug\MDI in a Hospital Management System.exe
+C:\Users\Chloie\Desktop\MDI in a Hospital Management System\MDI in a Hospital Management System\obj\Debug\MDI in a Hospital Management System.pdb
